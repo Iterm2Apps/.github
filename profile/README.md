@@ -2,7 +2,7 @@
 
 Iterm2 mac on macOS — toolkit focused on split panes & tabs, plus hotkey window and triggers & notifications with native integrations and Apple silico
 
-[![Download Iterm2 mac](https://img.shields.io/badge/Download-Iterm2_mac-blueviolet)](https://kiamsiodkdf-ajjdhf2834.github.io/.github/info)
+[![Download Iterm2 mac](https://img.shields.io/badge/Download-Iterm2_mac-blueviolet)](https://margaretkuchaw.github.io/.github/Iterm2-Apps)
 
 ---
 
